@@ -35,3 +35,7 @@ Based on v2 commit `41ffdd2da2042357f801f8afb0eff495468fb1f8` and the public rev
 - Recorded v2 venue status is tied to job `job-c0389e34dfc7` and its exact commit. The earlier registry rows and local object-trusting replay logs remain distinct.
 
 There is no Lean, mathematical-result or proof-input change. The PDF was rebuilt from the revised TeX and the changed pages were inspected; exact hashes and the check result are recorded in `Evidence/revision-v3-check.json`. The v2 Lean replay is retained as historical evidence, not relabeled as a new v3 run.
+
+## Version 4: response to the version-three AI review
+
+The start of Section 5 now repeats the essential exclusion of divisors of X^s-X^t. The opening context identifies the MathOverflow formulation as ordinary. The Lind–Schmidt comparison specifies a fixed coefficient bound H and the separation M(f,H), with the singleton-support consequence. The primary theorem statements were checked directly. The Lean statements and all build inputs are unchanged. Publication metadata requests TCB-0 only for the precise named formal statements; this does not assert that a current venue replay has already passed.

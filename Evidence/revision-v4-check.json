@@ -1,0 +1,44 @@
+{
+  "public_base_commit": "158eabee21a51999f4948c23e3329a5d6af34b30",
+  "unchanged_proof_and_build_inputs": [
+    {
+      "path": "SpacedPolynomials.lean",
+      "sha256": "d86e8608debb585622a6d42a65d6bc98f4c1c9500b6e2f1144cb616f5334af10"
+    },
+    {
+      "path": "SpacingTarget.lean",
+      "sha256": "b17e4fef1ccd16bffb8695c37e50c1ad6504afc31ef76e172641b575e782f531"
+    },
+    {
+      "path": "certxiv.json",
+      "sha256": "6ad77f0de293a3abc3aa45322efeeec140b786bf6112c06231b79ed6e2e0bc7e"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "03e6b813c1c631a33c62d29ad200e17fa38d84d998740c58fb4a82608c9082e8"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "930bbe424c03c37c02474777ad0ab276de008e6c13cfe6a21e4c72c70fc9c231"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    }
+  ],
+  "all_inputs_unchanged": true,
+  "new_lean_run": false,
+  "scope": "Prose and finite evidence revision; prior formal receipts retain their original scope.",
+  "manuscript": {
+    "source.tex": "3f3415f09307f8e80fda5ecac18714699ab99589a708cc63c2b1e6277e4b5316",
+    "source.pdf": "4810def82603727fce08c2e5708abb46f59250479a5ff8dff7f1b2879cae7e02"
+  },
+  "pdf_pages": 8,
+  "visual_review": {
+    "changed_pages_inspected": [
+      2,
+      6
+    ],
+    "result": "PASS: no clipping, missing glyphs, or overlapping text observed"
+  }
+}

@@ -1,6 +1,6 @@
 # Claim and evidence map
 
-Prose and provenance revision for v3, 13 December 2026. Project direction: Willy Nilsson. Mathematical, formal and audit work: ChatGPT/Codex.
+Prose and provenance revision for v4, 13 December 2026. Project direction: Willy Nilsson. Mathematical, formal and audit work: ChatGPT/Codex.
 
 | Manuscript claim | Main declaration | Expanded submission target |
 |---|---|---|
@@ -31,3 +31,5 @@ This v3 preparation changes prose, bibliography and evidence presentation only. 
 ## External-source review boundary
 
 `Evidence/PRIMARY_SOURCE_CHECK.md` identifies the checked primary passages for EFR's group-generation convention, Theorem B and the plus-sign example, and the centering clauses in both EF versions. The broader linear-group discussion remains restricted to symmetric laws. The MathOverflow and pinned upstream/parallel GitHub URLs are retained as provenance credits; their online bodies could not be retrieved during this revision. The parallel-proof method, model and date assertions have therefore been removed from the manuscript. This bounded citation review is separate from Lean proof verification.
+
+Version 4 addresses the public v3 review: the standing binomial exclusion is repeated in Section 5, the ordinary/Laurent historical distinction is explicit, and the Lind–Schmidt comparison states the fixed coefficient bound and support separation and explains the singleton case. No Lean or build input changes.
