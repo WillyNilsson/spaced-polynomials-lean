@@ -1,0 +1,52 @@
+{
+  "source": "https://certxiv.org/api/v1/papers/certxiv:2612.00064",
+  "observed_date": "2026-12-13",
+  "fields": {
+    "id": "certxiv:2612.00064",
+    "version": 2,
+    "version_url": "/abs/certxiv:2612.00064v2",
+    "source_repo_url": "https://github.com/WillyNilsson/spaced-polynomials-lean",
+    "proof_system": "Lean 4 (v4.33.1)",
+    "tcb_grade": "TCB-0",
+    "tcb_notes": "Sandboxed replay verified (Lean 4 (v4.33.1), commit 41ffdd2da2, job job-c0389e34dfc7).",
+    "audit_report": {
+      "citation_summary": {
+        "ghost_or_mismatch": 0,
+        "lookup_failed": 0,
+        "total": 7,
+        "unparsed": 0,
+        "unresolved": 3,
+        "verified": 4
+      },
+      "earned_tcb": "TCB-0",
+      "findings": [
+        {
+          "detail": "Citation 'mo' could not be matched to Crossref, DataCite, arXiv, Zenodo, or OpenAlex.",
+          "line": 1,
+          "rule": "citation:unverified-reference",
+          "severity": "warning",
+          "snippet": "mo"
+        },
+        {
+          "detail": "Citation 'oma' could not be matched to Crossref, DataCite, arXiv, Zenodo, or OpenAlex.",
+          "line": 1,
+          "rule": "citation:unverified-reference",
+          "severity": "warning",
+          "snippet": "oma"
+        },
+        {
+          "detail": "Citation 'parallel' could not be matched to Crossref, DataCite, arXiv, Zenodo, or OpenAlex.",
+          "line": 1,
+          "rule": "citation:unverified-reference",
+          "severity": "warning",
+          "snippet": "parallel"
+        }
+      ],
+      "passed": true,
+      "source_commit_sha": "41ffdd2da2042357f801f8afb0eff495468fb1f8",
+      "version": 2
+    },
+    "merkle_root": "fd271f81e1771603d83e10d802c768555d0423fbdf27b60ed1bbf47030b72a0c"
+  },
+  "scope": "Public v2 fields only; no private review feedback. This records the completed v2 kernel job, not the separate numerical-server scan job and not a v3 replay."
+}

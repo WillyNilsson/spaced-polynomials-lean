@@ -1,0 +1,54 @@
+{
+  "revision": "v3 prose and citation revision",
+  "baseline_commit": "41ffdd2da2042357f801f8afb0eff495468fb1f8",
+  "checked_at_utc": "2026-12-13T20:49:50.986577+00:00",
+  "proof_build_inputs_unchanged": true,
+  "proof_build_inputs_sha256": {
+    "SpacedPolynomials.lean": "d86e8608debb585622a6d42a65d6bc98f4c1c9500b6e2f1144cb616f5334af10",
+    "SpacingTarget.lean": "b17e4fef1ccd16bffb8695c37e50c1ad6504afc31ef76e172641b575e782f531",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lakefile.toml": "930bbe424c03c37c02474777ad0ab276de008e6c13cfe6a21e4c72c70fc9c231",
+    "lake-manifest.json": "03e6b813c1c631a33c62d29ad200e17fa38d84d998740c58fb4a82608c9082e8",
+    "certxiv.json": "6ad77f0de293a3abc3aa45322efeeec140b786bf6112c06231b79ed6e2e0bc7e"
+  },
+  "lean_rebuilt_for_this_revision": false,
+  "lean_evidence": "Recorded v2 local replay plus observed venue TCB-0 job job-c0389e34dfc7 at the exact unchanged baseline; no new v3 venue replay claimed.",
+  "pdf_build": {
+    "command": [
+      "tectonic",
+      "source.tex"
+    ],
+    "return_code": 0,
+    "pages": 8,
+    "bytes": 101969,
+    "inspected_pages": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "inspection": "No clipping, missing glyphs, broken references or overfull boxes in final inspected pages; one underfull bibliography line remains a harmless TeX warning."
+  },
+  "bib_keys_match_inline_bibliography": [
+    "boyd",
+    "ef",
+    "efr",
+    "mo",
+    "ls",
+    "oma",
+    "parallel"
+  ],
+  "git_diff_check_return_code": 0,
+  "files_sha256": {
+    "source.tex": "8690c1712845ed41b9a4d802f82cdfcaa91f113d24234d27e7dc2deec78f0391",
+    "source.pdf": "cc8474c0c5c0bdb28ead50eebeec2794440a3958aa740a26d5a5b81d39b41610",
+    "references.bib": "d60fc3cb913bedbfd5098eb41456cc222da56478008578a02f5b17cc84fa4d65",
+    "CLAIM_MAP.md": "2972e566baaf409f6f9383d642cb89ac82e579c9c77b5f42c135c08dad169273",
+    "README.md": "cf4c7f265f2a6de83d7be13e4c86aaa63221cd2be0e5218c4d408a2e7d788f35",
+    "REVISION_NOTES.md": "c167bba3f41c917c3279cc3d910c751213501c41738d901ac3c5bf71ba61d41d",
+    "REVIEW_RESPONSE.md": "28a5cb668f34b2470bd3b0742b1ac6d52b0ae14a943b1124c32978e24cf3ec55",
+    "Evidence/PRIMARY_SOURCE_CHECK.md": "d1fc22fc13a55f3f461bffdb50f47d1fe7b37b63e30b88a4e030f1585bb5337e",
+    "Evidence/venue-v2-record.json": "c1ecb13cb86ece3d0a89c8941d2a254070cf0d05d9140306becd6e8e54afd585"
+  },
+  "source_review_boundary": "EFR v1 and EF v1/v3 primary HTML checked. MO/upstream/parallel bodies not retrieved during this pass; prior credits retained, method/model/date assertions removed."
+}
