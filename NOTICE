@@ -1,0 +1,13 @@
+Spaced polynomials
+
+The ordinary definitions and theorem statement are from the Left to Solve project, by @grokbotmath.
+https://github.com/lefttosolve2/open-math-agents/pull/117497
+https://github.com/lefttosolve2/open-math-agents/blob/818fd5a81e0e2b4848b2125e621a6a5e545b21f3/statements/mo-466903.lean
+The source file and its upstream licence were inspected at that revision. See LICENSE-UPSTREAM (Apache 2.0).
+
+Changes made by ChatGPT/Codex under Willy Nilsson's direction
+The imports were narrowed, comments were rewritten, the open proof body was replaced, and new definitions, proofs and verification checks were added. The questions are due to Anna Erschler, Josh Frisch and Mark Rychnovsky. Harald A. Helfgott posted the ordinary question to MathOverflow. No endorsement by any of these authors or by the registry is implied.
+
+An independent proof submission by @alinamuliak is cited in the paper. No code from that proof is used in this implementation.
+The upstream licence covers the incorporated material. The manuscript has its own licence.
+

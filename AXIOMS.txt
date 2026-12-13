@@ -1,0 +1,22 @@
+SpacedPolynomials.lean
+'OMA.S_mo_466903.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpacingTarget.lean
+'OMA.S_mo_466903.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.exponential_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.top_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.laurent_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.laurent_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.laurent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.laurent_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.simultaneous_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.inc_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.spacing_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.inc_not_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.ordinary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.laurent_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.ordinary_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spacing.laurent_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
