@@ -7,7 +7,7 @@ The paper answers the spaced polynomial question for the ordinary and Laurent ri
 ## What is checked
 
 - SpacedPolynomials.lean proves the two main theorems. In namespace Spacing see ordinary_iff, laurent_iff, ordinary_growth, laurent_growth, classification, laurent_intrinsic, simultaneous_witness and dichotomy.
-- SpacingTarget.lean spells out the ordinary question and the Laurent height statement with their precise exceptions. It also checks the list of axioms used.
+- SpacingTarget.lean exposes eight named theorems in the Submission namespace. It spells out the ordinary and Laurent questions, coefficient bounds, full nonzero-polynomial classifications and simultaneous witnesses with their precise exceptions. It also checks the list of axioms used. CLAIM_MAP.md maps the manuscript to these declarations.
 - The refinement in §4.1 at a specified exterior root is written mathematics. The examples, interpretation via Mahler measure and applications to groups do not follow from a machine-checked formalization of the external results.
 
 ## Context and credit
@@ -25,4 +25,6 @@ The project pins Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af69295547
     lake env leanchecker SpacedPolynomials
     lake env leanchecker SpacingTarget
 
-The source files contain the axiom commands. The local reports are collected in AXIOMS.txt. They use subsets of propext, Classical.choice and Quot.sound. The local build reused the pinned Mathlib and dependency checkouts. It did not download and rebuild Mathlib from scratch. A separate local kernel replay with --fresh also checked the modules in a combined development against an initially empty environment. This uses the same Lean kernel.
+The source files contain the axiom commands. The fresh local reports in AXIOMS.txt use subsets of propext, Classical.choice and Quot.sound. On 13 December 2026 both project modules, including the expanded named targets, were compiled against the pinned Mathlib source checkout and its object cache, then replayed separately with leanchecker. This uses Lean's own kernel and trusts imported Mathlib objects; it is not an independent implementation of Lean. Evidence/ contains source hashes and the actual replay logs. certxiv.json selects the root Lean project explicitly.
+
+The existing [certXiv version 1](https://certxiv.org/abs/certxiv:2612.00064v1) has its own public TCB-0 record. This preparation branch makes the claim boundary easier to inspect; it does not assert a new public certificate or a new proof of the already formalized classifications. See REVISION_NOTES.md.

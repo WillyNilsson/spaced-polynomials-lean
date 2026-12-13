@@ -1,8 +1,12 @@
-SpacedPolynomials.lean
 'OMA.S_mo_466903.main' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-SpacingTarget.lean
-'OMA.S_mo_466903.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.ordinary_question' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.ordinary_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.laurent_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.laurent_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.laurent_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.ordinary_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.laurent_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Submission.ordinary_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Spacing.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Spacing.exponential_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Spacing.top_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
